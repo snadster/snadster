@@ -70,7 +70,7 @@ Are you trying to contact me?
 ---
 
 ## 🍃 Personal 🍂
-I do a bunch of art. Currently most of it is uploaded on my [![neocities]](https://snadster.neocities.org/), so check that whole mess out, or just trust me on it. 
+I do a bunch of art. Currently most of it is uploaded on my ![neocities](https://snadster.neocities.org/), so check that whole mess out, or just trust me on it. 
 Other than programming and digital art, I have around about 500 hobbies. This is because I was born with the "how hard could it be" gene,
 which makes me believe I could feasibly do most things armed only with my willpower and enough time.
 <br>
